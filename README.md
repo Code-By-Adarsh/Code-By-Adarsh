@@ -2,94 +2,28 @@
 
 ---
 
-## 👋 About Me
+# 💫 About Me:
+QA Automation Tester with hands-on manual and automation testing experience across Web3, e-commerce, and SaaS applications.<br>Skilled in STLC-driven test design, defect management, and API testing, with a growing automation portfolio spanning Selenium/Java<br>and Playwright/JavaScript. Comfortable operating independently in fast-moving, ambiguous product environments
 
-🚀 Aspiring QA Automation Tester  
 
-💡 Building strong experience in AI, Database and API Testing 
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/adarsh-jayprakash-mishra) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@codebyadarsh) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/AdarshMi18) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adarshmishra70931@gmail.com) 
 
-🧪 Skilled in Manual Testing & Automation (Selenium, TestNG)  
+# 💻 Tech Stack:
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Code-By-Adarsh&theme=chartreuse-dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=Code-By-Adarsh&theme=chartreuse-dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Code-By-Adarsh&theme=chartreuse-dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-📦 Currently working with Jira, Postman, Mysql, Selenium, Maven  
-
----
-
-## 🛠 Tech Stack
-**Java • JavaScript • MySQL • Maven • Git & GitHub • Selenium • TestNG • Postman • Jira**
-
----
-
-📫 Reach me at: adarshmishra70931@gmail.com
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
+[![](https://komarev.com/ghpvc/?username=Code-By-Adarsh&icon=0&color=1)](https://visitcount.itsvg.in)
 
-### 📬 Connect with Me  
+  ## 💰 You can help me by Donating
+  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/codebyadarsh) [![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/skillta) 
 
-<p align="center">
-  <a href="adarshmishra70931@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-091519?style=for-the-badge&logo=gmail&logoColor=61DAFB" />
-  </a>
-  <a href="https://www.linkedin.com/in/adarsh-jayprakash-mishra">
-    <img src="https://img.shields.io/badge/LinkedIn-091519?style=for-the-badge&logo=linkedin&logoColor=61DAFB" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Code-By-Adarsh">
-    <img src="https://komarev.com/ghpvc/?username=Code-By-Adarsh&color=3a8296&label=Profile%20Views" />
-  </a>
-  <a href="https://github.com/Code-By-Adarsh">
-    <img src="https://img.shields.io/github/followers/Code-By-Adarsh?label=GitHub%20Followers&color=3a8296&style=flat" />
-  </a>
-</p>
-
----
-
-### 🧠 Skills
-<p align="center">
-  <a href="https://go-skill-icons.vercel.app/">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=java,javascript,selenium,jenkins,postman,maven,mysql&theme=light" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://go-skill-icons.vercel.app/">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=jira,git,github,html,css,py&theme=light" />
-  </a>
-</p>
-
----
-
-### ⚙️ Tools
-<p align="center">
-  <a href="https://go-skill-icons.vercel.app/">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,jira,idea,netlify,vscode,windows&theme=light" />
-  </a>
-</p>
-
----
-
-## 🎓 Certifications & Badges
-
-<a href="https://badges.parchment.com/public/assertions/TQLsqhmkT6iz7A9Zab9DfA" target="_blank">
-  <img src="https://badges.parchment.com/public/assertions/TQLsqhmkT6iz7A9Zab9DfA/image" width="120" alt="Postman Student Expert Badge"/>
-</a>
-
-### Postman API Fundamentals – Student Expert  
-**Issued by Postman**
-
-This certification validates my hands-on understanding of **REST APIs** and **API testing fundamentals**, with practical exposure to real-world API workflows.
-
-```bash
-🔗 https://badges.parchment.com/public/assertions/TQLsqhmkT6iz7A9Zab9DfA
-```
-
----
-
-## ✍️ Random Dev Quote
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&bg_color=0:3a8296,100:000000&border_color=61DAFB&text_color=61DAFB" />
-</p>
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3a8296,100:091519&height=100&section=footer&text=Thanks%20for%20Visiting%20👋🏻&fontSize=40&fontColor=61DAFB&animation=twinkling" />
+  
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
